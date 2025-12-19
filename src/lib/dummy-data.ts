@@ -1,0 +1,292 @@
+import type { Content } from "@/types";
+
+// Dummy data untuk development (tanpa gambar - admin bisa tambahkan via CRUD)
+export const dummyContents: Content[] = [
+  {
+    id: "1",
+    title: "Solo Leveling",
+    description: "Dalam dunia di mana pemburu—manusia yang memiliki kekuatan magis—harus bertarung melawan monster untuk melindungi umat manusia. Sung Jin-Woo adalah pemburu terlemah, namun setelah misi yang hampir membunuhnya, ia mendapatkan kekuatan misterius yang memungkinkannya untuk 'level up' tanpa batas.",
+    type: "SERIES",
+    releaseDate: new Date("2024-01-06"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.9,
+    viewCount: 150000,
+    isFeatured: true,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "2", name: "Fantasy", slug: "fantasy" },
+    ],
+  },
+  {
+    id: "2",
+    title: "Jujutsu Kaisen",
+    description: "Yuji Itadori adalah siswa SMA dengan kemampuan atletis yang luar biasa. Suatu hari, ia memakan jari terkutuk Raja Iblis Sukuna untuk melindungi temannya, dan hidupnya berubah selamanya.",
+    type: "SERIES",
+    releaseDate: new Date("2020-10-03"),
+    ageRating: "R",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.6,
+    viewCount: 200000,
+    isFeatured: true,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "3", name: "Supernatural", slug: "supernatural" },
+    ],
+  },
+  {
+    id: "3",
+    title: "Demon Slayer: Kimetsu no Yaiba",
+    description: "Tanjiro Kamado adalah seorang anak baik hati yang mencari nafkah dengan menjual arang. Namun kehidupannya berubah ketika keluarganya dibantai oleh iblis dan adiknya Nezuko berubah menjadi iblis.",
+    type: "SERIES",
+    releaseDate: new Date("2019-04-06"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.7,
+    viewCount: 300000,
+    isFeatured: true,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "3", name: "Supernatural", slug: "supernatural" },
+      { id: "4", name: "Historical", slug: "historical" },
+    ],
+  },
+  {
+    id: "4",
+    title: "Attack on Titan",
+    description: "Setelah serangan Titan yang menghancurkan kotanya dan membunuh ibunya, Eren Yeager bersumpah untuk membersihkan Bumi dari semua Titan dan bergabung dengan Korps Survei.",
+    type: "SERIES",
+    releaseDate: new Date("2013-04-07"),
+    ageRating: "R",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 9.0,
+    viewCount: 500000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "5", name: "Drama", slug: "drama" },
+      { id: "2", name: "Fantasy", slug: "fantasy" },
+    ],
+  },
+  {
+    id: "5",
+    title: "One Piece",
+    description: "Monkey D. Luffy dan kru bajak lautnya menjelajahi Grand Line untuk mencari harta karun terbesar di dunia, One Piece, dan menjadi Raja Bajak Laut berikutnya.",
+    type: "SERIES",
+    releaseDate: new Date("1999-10-20"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.9,
+    viewCount: 450000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "6", name: "Adventure", slug: "adventure" },
+      { id: "7", name: "Comedy", slug: "comedy" },
+    ],
+  },
+  {
+    id: "6",
+    title: "My Hero Academia",
+    description: "Di dunia di mana memiliki kekuatan super adalah hal normal, Izuku Midoriya lahir tanpa kekuatan. Namun impiannya untuk menjadi pahlawan tidak pernah padam.",
+    type: "SERIES",
+    releaseDate: new Date("2016-04-03"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.4,
+    viewCount: 350000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "8", name: "School", slug: "school" },
+    ],
+  },
+  {
+    id: "7",
+    title: "Spy x Family",
+    description: "Seorang mata-mata kelas atas harus membangun keluarga palsu untuk menjalankan misi. Tanpa ia ketahui, 'istri' barunya adalah pembunuh bayaran dan 'putri' angkatnya adalah seorang cenayang.",
+    type: "SERIES",
+    releaseDate: new Date("2022-04-09"),
+    ageRating: "PG",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.6,
+    viewCount: 280000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "7", name: "Comedy", slug: "comedy" },
+      { id: "9", name: "Slice of Life", slug: "slice-of-life" },
+    ],
+  },
+  {
+    id: "8",
+    title: "Chainsaw Man",
+    description: "Denji adalah pemuda miskin yang bekerja sebagai pemburu iblis untuk melunasi hutang ayahnya. Setelah dikhianati dan dibunuh, ia bergabung dengan iblis gergaji mesin dan mendapat kehidupan kedua.",
+    type: "SERIES",
+    releaseDate: new Date("2022-10-12"),
+    ageRating: "R",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.5,
+    viewCount: 220000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "10", name: "Horror", slug: "horror" },
+    ],
+  },
+  {
+    id: "9",
+    title: "Frieren: Beyond Journey's End",
+    description: "Setelah mengalahkan Raja Iblis, penyihir elf Frieren memulai perjalanan baru. Sebagai makhluk yang hidup ribuan tahun, ia mencoba memahami makna hubungan dengan manusia yang berumur pendek.",
+    type: "SERIES",
+    releaseDate: new Date("2023-09-29"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 9.1,
+    viewCount: 180000,
+    isFeatured: true,
+    status: "PUBLISHED",
+    genres: [
+      { id: "6", name: "Adventure", slug: "adventure" },
+      { id: "2", name: "Fantasy", slug: "fantasy" },
+      { id: "5", name: "Drama", slug: "drama" },
+    ],
+  },
+  {
+    id: "10",
+    title: "Suzume",
+    description: "Suzume, seorang gadis 17 tahun dari kota kecil di Kyushu, bertemu dengan pemuda misterius yang mencari 'pintu'. Bersama-sama mereka harus menutup pintu-pintu yang membawa bencana ke Jepang.",
+    type: "MOVIE",
+    releaseDate: new Date("2022-11-11"),
+    ageRating: "PG",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: 122,
+    videoUrl: null,
+    rating: 8.3,
+    viewCount: 250000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "6", name: "Adventure", slug: "adventure" },
+      { id: "2", name: "Fantasy", slug: "fantasy" },
+      { id: "11", name: "Romance", slug: "romance" },
+    ],
+  },
+  {
+    id: "11",
+    title: "Your Name",
+    description: "Mitsuha adalah gadis SMA yang tinggal di pedesaan dan bermimpi hidup di Tokyo. Taki adalah siswa SMA di Tokyo. Suatu hari, mereka terbangun dan menemukan bahwa mereka telah bertukar tubuh.",
+    type: "MOVIE",
+    releaseDate: new Date("2016-08-26"),
+    ageRating: "PG",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: 106,
+    videoUrl: null,
+    rating: 8.9,
+    viewCount: 400000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "11", name: "Romance", slug: "romance" },
+      { id: "2", name: "Fantasy", slug: "fantasy" },
+      { id: "5", name: "Drama", slug: "drama" },
+    ],
+  },
+  {
+    id: "12",
+    title: "Naruto Shippuden",
+    description: "Naruto Uzumaki kembali setelah 2,5 tahun berlatih dengan Jiraiya. Kini ia harus menghadapi organisasi Akatsuki yang mengincar Kyuubi di dalam tubuhnya.",
+    type: "SERIES",
+    releaseDate: new Date("2007-02-15"),
+    ageRating: "PG13",
+    thumbnailUrl: null,
+    backdropUrl: null,
+    trailerUrl: null,
+    duration: null,
+    videoUrl: null,
+    rating: 8.7,
+    viewCount: 600000,
+    isFeatured: false,
+    status: "PUBLISHED",
+    genres: [
+      { id: "1", name: "Action", slug: "action" },
+      { id: "6", name: "Adventure", slug: "adventure" },
+    ],
+  },
+];
+
+// Helper functions untuk filter
+export const getFeaturedContent = () => 
+  dummyContents.filter((c) => c.isFeatured);
+
+export const getTrendingContent = () =>
+  [...dummyContents].sort((a, b) => b.viewCount - a.viewCount).slice(0, 10);
+
+export const getNewReleases = () =>
+  [...dummyContents].sort(
+    (a, b) =>
+      new Date(b.releaseDate || 0).getTime() -
+      new Date(a.releaseDate || 0).getTime()
+  ).slice(0, 10);
+
+export const getTopRated = () =>
+  [...dummyContents].sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 10);
+
+export const getContentByGenre = (genreSlug: string) =>
+  dummyContents.filter((c) =>
+    c.genres?.some((g) => g.slug === genreSlug)
+  );
+
+export const getAnime = () =>
+  dummyContents.filter((c) => c.type === "SERIES");
+
+export const getMovies = () =>
+  dummyContents.filter((c) => c.type === "MOVIE");
